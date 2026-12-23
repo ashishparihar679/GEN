@@ -1,8 +1,10 @@
-pip install langchain
-pip install langchain-google-genai
+
+langchain
+langchain-google-genai
 langchain-community
-langchain_ollama
+langchain-ollama
 pypdf
 docx2txt
-contraction
+contractions
 textblob
+nltk,spacy
